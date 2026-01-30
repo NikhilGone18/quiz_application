@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- START SCREEN -->
+  <div id="startScreen" class="card">
+    <img src="quiz.png" alt="Quiz Banner" class="banner">
+
+    <h1>Dynamic Quiz Application</h1>
+
+    <label>Category</label>
+    <select id="category">
+      <option value="general">General Knowledge</option>
+      <option value="math">Mathematics</option>
+    </select>
+
+    <label>Difficulty</label>
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+
+    <button class="start-btn" id="startBtn">START</button>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div id="quizScreen" class="card hidden">
+    <div class="top-bar">
+      <div id="progressBar"><span></span></div>
+      <div id="timer">
+  ⏱     <span id="timeValue">10</span>
+      </div>
+
+    </div>
+
+    <h2 id="question"></h2>
+    <div id="options"></div>
+
+    <button id="nextBtn">Next</button>
+  </div>
+
+  <!-- RESULT SCREEN -->
+  <div id="resultScreen" class="card hidden">
+    <h1>Result Analysis</h1>
+
+    <p id="scoreText"></p>
+
+    <canvas id="timeChart" width="320" height="200"></canvas>
+    <canvas id="accuracyChart" width="320" height="200"></canvas>
+
+    <button class="retake-btn" onclick="location.reload()">Retake Quiz</button>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
